@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>מספרת דוד</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>מספרת דוד</h1>
+      <p>תספורת גברים מקצועית</p>
+    </header>
+
+    <main>
+      <section>
+        <h2>השירותים שלנו</h2>
+        <ul>
+          <li>תספורת — 60 ש"ח</li>
+          <li>תספורת + זקן — 90 ש"ח</li>
+          <li>עיצוב זקן — 40 ש"ח</li>
+          <li>מסאז' מפנק - 100 ש"ח</li>
+        </ul>
+      </section>
+    </main>
+    <section>
+      <h2>קביעת תור</h2>
+      <form>
+        <label>שם</label>
+        <input type="text" id="name" placeholder="השם שלך" />
+
+        <label>טלפון</label>
+        <input type="tel" id="phone" placeholder="050-0000000" />
+
+        <label>שירות</label>
+        <select id="service">
+          <option value="תספורת">תספורת — 60 ש"ח</option>
+          <option value="תספורת + זקן">תספורת + זקן — 90 ש"ח</option>
+          <option value="עיצוב זקן">עיצוב זקן — 40 ש"ח</option>
+          <option value="מסאז' מפנק">מסאז' מפנק - 100 ש"ח</option>
+        </select>
+
+        <label>תאריך</label>
+        <input type="date" id="date" />
+
+        <button type="button" id="sendBtn">שליחה בוואטסאפ</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>פתוח ראשון עד חמישי, 9:00–19:00</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
